@@ -1,0 +1,21 @@
+{
+  "name": "whisprtree-automation",
+  "version": "1.0.0",
+  "description": "Order automation for Whisprtree: Shopify order -> voice recording page -> QR code -> Merchize fulfillment",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "dotenv": "^16.4.5",
+    "qrcode": "^1.5.3",
+    "sharp": "^0.35.6",
+    "multer": "^2.0.0",
+    "nodemailer": "^10.6.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
